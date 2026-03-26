@@ -37,6 +37,10 @@
 - One row per active validated weather event on that date.
 - Includes point forecast, observed high so far when available, top exact-temperature probability, and top bucket probability.
 
+## `artifacts/date_forecasts/date_forecasts_YYYY-MM-DD.json`
+
+- Git-tracked snapshot copied from `reports/` when a specific export should be versioned in the repository.
+
 ## `runtime.db.daily_location_forecasts`
 
 - SQLite mirror of `date_forecasts_YYYY-MM-DD.json`.

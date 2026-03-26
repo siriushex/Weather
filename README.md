@@ -57,6 +57,7 @@ discover_markets
 
 - `src/weather_poly_edge/`: package code
 - `docs/`: strategy, audit, data model, backtesting, and risk-control docs
+- `artifacts/date_forecasts/`: tracked forecast snapshots exported from live runs
 - `tests/`: parser, contracts, forecast, backtest, and execution tests
 - `scripts/`: thin wrappers around the CLI commands
 - `configs/default.toml`: default runtime configuration
