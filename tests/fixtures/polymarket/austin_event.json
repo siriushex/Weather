@@ -1,0 +1,71 @@
+{
+  "id": "306351",
+  "slug": "highest-temperature-in-austin-on-march-29-2026",
+  "title": "Highest temperature in Austin on March 29?",
+  "description": "This market will resolve to the temperature range that contains the highest temperature recorded at the Austin-Bergstrom International Airport Station in degrees Fahrenheit on 29 Mar '26.\n\nThe resolution source for this market will be information from Wunderground, specifically the highest temperature recorded for all times on this day by the Forecast for the Austin-Bergstrom International Airport Station once information is finalized, available here: https://www.wunderground.com/history/daily/us/tx/austin/KAUS.\n\nThis market can not resolve to \"Yes\" until all data for this date has been finalized.\n\nThe resolution source for this market measures temperatures to whole degrees Fahrenheit (eg, 21°F). Thus, this is the level of precision that will be used when resolving the market.\n\nAny revisions to temperatures recorded after data is finalized for this market's timeframe will not be considered for this market's resolution.",
+  "resolutionSource": "https://www.wunderground.com/history/daily/us/tx/austin/KAUS",
+  "startDate": "2026-03-25T10:38:35.572343Z",
+  "endDate": "2026-03-29T12:00:00Z",
+  "liquidity": 13773.57066,
+  "volume": 893.714887,
+  "negRiskMarketID": "0x4ec6828001870de0a5ff48bbc79d5fb14086b7909b4c83d456be3da2e3e9cb00",
+  "markets": [
+    {
+      "id": "1715080",
+      "question": "Will the highest temperature in Austin be 73°F or below on March 29?",
+      "slug": "highest-temperature-in-austin-on-march-29-2026-73forbelow",
+      "groupItemTitle": "73°F or below",
+      "groupItemThreshold": "0",
+      "clobTokenIds": "[\"86407999540935678845186817644821041956036982806403139518070767472029185528795\", \"41343127009053443896086605990783199168785802828697260649613827285095622384688\"]",
+      "orderPriceMinTickSize": 0.001,
+      "orderMinSize": 5,
+      "bestBid": 0.03,
+      "bestAsk": 0.068,
+      "spread": 0.038,
+      "lastTradePrice": 0.03
+    },
+    {
+      "id": "1715081",
+      "question": "Will the highest temperature in Austin be between 74-75°F on March 29?",
+      "slug": "highest-temperature-in-austin-on-march-29-2026-74-75f",
+      "groupItemTitle": "74-75°F",
+      "groupItemThreshold": "1",
+      "clobTokenIds": "[\"82040236806623927311189387894704650848975911336340930598600527810112658803858\", \"72085876582789875021034608250169899943902652234421821922333631757334439736223\"]",
+      "orderPriceMinTickSize": 0.01,
+      "orderMinSize": 5,
+      "bestBid": 0.02,
+      "bestAsk": 0.17,
+      "spread": 0.15,
+      "lastTradePrice": 0.095
+    },
+    {
+      "id": "1715082",
+      "question": "Will the highest temperature in Austin be between 76-77°F on March 29?",
+      "slug": "highest-temperature-in-austin-on-march-29-2026-76-77f",
+      "groupItemTitle": "76-77°F",
+      "groupItemThreshold": "2",
+      "clobTokenIds": "[\"25159577694675145720694324970936444086871550755762667294525413696295155993931\", \"109368621749641237288351490726362743574135183892596767108242696604498980623482\"]",
+      "orderPriceMinTickSize": 0.01,
+      "orderMinSize": 5,
+      "bestBid": 0.02,
+      "bestAsk": 0.19,
+      "spread": 0.17,
+      "lastTradePrice": 0.105
+    },
+    {
+      "id": "1715083",
+      "question": "Will the highest temperature in Austin be between 78-79°F on March 29?",
+      "slug": "highest-temperature-in-austin-on-march-29-2026-78-79f",
+      "groupItemTitle": "78-79°F",
+      "groupItemThreshold": "3",
+      "clobTokenIds": "[\"11111111111111111111111111111111111111111111111111111111111111111\", \"22222222222222222222222222222222222222222222222222222222222222222\"]",
+      "orderPriceMinTickSize": 0.01,
+      "orderMinSize": 5,
+      "bestBid": 0.02,
+      "bestAsk": 0.18,
+      "spread": 0.16,
+      "lastTradePrice": 0.10
+    }
+  ]
+}
+

@@ -1,0 +1,71 @@
+{
+  "id": "306344",
+  "slug": "highest-temperature-in-warsaw-on-march-29-2026",
+  "title": "Highest temperature in Warsaw on March 29?",
+  "description": "This market will resolve to the temperature range that contains the highest temperature recorded at the Warsaw Chopin Airport Station in degrees Celsius on 29 Mar '26.\n\nThe resolution source for this market will be information from Wunderground, specifically the highest temperature recorded for all times on this day by the Forecast for the Warsaw Chopin Airport Station once information is finalized, available here: https://www.wunderground.com/history/daily/pl/warsaw/EPWA.\n\nThis market can not resolve to \"Yes\" until all data for this date has been finalized.\n\nThe resolution source for this market measures temperatures to whole degrees Celsius (eg, 9°C). Thus, this is the level of precision that will be used when resolving the market.\n\nAny revisions to temperatures recorded after data is finalized for this market's timeframe will not be considered for this market's resolution.",
+  "resolutionSource": "https://www.wunderground.com/history/daily/pl/warsaw/EPWA",
+  "startDate": "2026-03-25T10:49:50.654553Z",
+  "endDate": "2026-03-29T12:00:00Z",
+  "liquidity": 14485.63575,
+  "volume": 385.34597,
+  "negRiskMarketID": "0x16aa23bed910b040e63e1c1f180f33e71057c1ecb1883fec089445e47d510c00",
+  "markets": [
+    {
+      "id": "1715003",
+      "question": "Will the highest temperature in Warsaw be 7°C or below on March 29?",
+      "slug": "highest-temperature-in-warsaw-on-march-29-2026-7corbelow",
+      "groupItemTitle": "7°C or below",
+      "groupItemThreshold": "0",
+      "clobTokenIds": "[\"112735899165969092188754875558477127779855525750938583619200182732910656440819\", \"51755214763938966791215900493531165676231074281543083297082970383941250557677\"]",
+      "orderPriceMinTickSize": 0.001,
+      "orderMinSize": 5,
+      "bestBid": 0.01,
+      "bestAsk": 0.028,
+      "spread": 0.018,
+      "lastTradePrice": 0.019
+    },
+    {
+      "id": "1715004",
+      "question": "Will the highest temperature in Warsaw be 8°C on March 29?",
+      "slug": "highest-temperature-in-warsaw-on-march-29-2026-8c",
+      "groupItemTitle": "8°C",
+      "groupItemThreshold": "1",
+      "clobTokenIds": "[\"87125639955614045864438675593125213484515369390933762924918710164533267851885\", \"47330480406341933728288673738802336705821947366585645748339378616163784505691\"]",
+      "orderPriceMinTickSize": 0.01,
+      "orderMinSize": 5,
+      "bestBid": 0.02,
+      "bestAsk": 0.17,
+      "spread": 0.15,
+      "lastTradePrice": 0.095
+    },
+    {
+      "id": "1715005",
+      "question": "Will the highest temperature in Warsaw be 9°C on March 29?",
+      "slug": "highest-temperature-in-warsaw-on-march-29-2026-9c",
+      "groupItemTitle": "9°C",
+      "groupItemThreshold": "2",
+      "clobTokenIds": "[\"33333333333333333333333333333333333333333333333333333333333333333\", \"44444444444444444444444444444444444444444444444444444444444444444\"]",
+      "orderPriceMinTickSize": 0.01,
+      "orderMinSize": 5,
+      "bestBid": 0.03,
+      "bestAsk": 0.16,
+      "spread": 0.13,
+      "lastTradePrice": 0.095
+    },
+    {
+      "id": "1715006",
+      "question": "Will the highest temperature in Warsaw be 10°C or higher on March 29?",
+      "slug": "highest-temperature-in-warsaw-on-march-29-2026-10corhigher",
+      "groupItemTitle": "10°C or higher",
+      "groupItemThreshold": "3",
+      "clobTokenIds": "[\"55555555555555555555555555555555555555555555555555555555555555555\", \"66666666666666666666666666666666666666666666666666666666666666666\"]",
+      "orderPriceMinTickSize": 0.01,
+      "orderMinSize": 5,
+      "bestBid": 0.04,
+      "bestAsk": 0.18,
+      "spread": 0.14,
+      "lastTradePrice": 0.11
+    }
+  ]
+}
+

@@ -1,0 +1,38 @@
+[project]
+name = "weather-poly-edge"
+
+[storage]
+data_dir = "data"
+runtime_db = "data/runtime/runtime.db"
+
+[polymarket]
+gamma_url = "https://gamma-api.polymarket.com"
+data_api_url = "https://data-api.polymarket.com"
+clob_url = "https://clob.polymarket.com"
+request_timeout_seconds = 20
+event_page_size = 200
+
+[weather]
+forecast_hours_fresh = 6
+observation_hours_fresh = 12
+supported_source_families = ["wunderground", "noaa", "hko"]
+preferred_models = ["ecmwf_ifs04", "gfs_seamless", "icon_seamless", "gem_seamless"]
+
+[risk]
+paper_bankroll = 10000
+min_net_edge = 0.02
+kelly_fraction = 0.10
+max_event_exposure = 150
+max_station_exposure = 250
+max_total_exposure = 750
+daily_loss_cap = 300
+max_open_orders = 20
+slippage_bps_default = 150
+confidence_haircut_floor = 0.15
+
+[evaluation]
+min_resolved_event_days = 60
+paper_days_required = 14
+base_slippage_bps = 75
+stress_slippage_bps = 200
+min_train_samples_for_calibration = 30

@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "weather-poly-edge"
+version = "0.1.0"
+description = "Settlement-aligned research and execution stack for Polymarket temperature markets."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "OpenAI Codex" }
+]
+dependencies = [
+  "httpx>=0.27.0",
+  "pydantic>=2.9.0",
+  "pandas>=2.2.0",
+  "duckdb>=1.1.0",
+  "pyarrow>=18.0.0",
+  "typer>=0.12.0",
+  "rich>=13.9.0",
+  "scikit-learn>=1.5.0",
+  "numpy>=2.1.0",
+  "py-clob-client>=0.25.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[project.scripts]
+weather-poly-edge = "weather_poly_edge.cli:app"
+discover_markets = "weather_poly_edge.cli:discover_markets_entry"
+backfill_market_data = "weather_poly_edge.cli:backfill_market_data_entry"
+backfill_weather_data = "weather_poly_edge.cli:backfill_weather_data_entry"
+build_dataset = "weather_poly_edge.cli:build_dataset_entry"
+run_walkforward = "weather_poly_edge.cli:run_walkforward_entry"
+report_eval = "weather_poly_edge.cli:report_eval_entry"
+run_paper = "weather_poly_edge.cli:run_paper_entry"
+check_live_readiness = "weather_poly_edge.cli:check_live_readiness_entry"
+run_live = "weather_poly_edge.cli:run_live_entry"
+
+[tool.hatch.build]
+dev-mode-dirs = ["src"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/weather_poly_edge"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
